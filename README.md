@@ -2,7 +2,7 @@
 
 Personal portfolio website of **Mohammad Arfath Zabi**, Diploma CSE student and aspiring web developer from Bengaluru.
 
-**Live site:** _add your Vercel link here_
+**Live site:** https://expense-tracker-4559.vercel.app
 
 ## Sections
 
